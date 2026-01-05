@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;700&display=swap');
+
+* {
+
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Titillium Web", sans-serif;
+}
+
+.container {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.6)),
+        url(images/1179611.jpg);
+    background-position: center;
+    background-size: cover;
+    width: 100%;
+    height: 100vh;
+    padding-left: 8%;
+    padding-right: 8%;
+}
+
+p{
+    line-height: 16px;
+    font-size: 16px;
+    color: white;
+
+}
+
+.btn {
+    padding: 15px;
+    margin-top: 20px;
+    border: 1px solid rgb(229, 245, 7);
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: 600;
+    color: black;
+    background-color: white;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.btn:hover {
+    color: white;
+    background-color: black;
+    border-color: white;
+}
+
+.navbar {
+    height: 12%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    column-gap: 20px;
+    padding: 20px 20px;
+
+}
+
+nav ul li {
+    list-style: none;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+
+    transition: 0.4s;
+}
+
+nav ul li a:hover {
+    color: rgba(255, 255, 7, 0.568);
+
+}
+
+nav ul li {
+    position: relative;
+}
+
+nav ul li ul{
+    display: none;
+    position: absolute;
+    top: 15px;
+    right: -30px;
+}
+
+nav ul li:hover ul{
+    display: block;
+
+}
+
+nav ul li:hover ul a{
+ width: 60px;
+}
+
+.col {
+    flex: 1;
+
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+    height: 88%;
+
+}
+
+h1 {
+    font-size: 70px;
+    color: white;
+}
+
+.desc {
+    color: white;
+}
+
+.cards{
+    display: grid;
+    grid-template-columns: repeat(2,1fr) ;
+    max-width: 500px;
+    margin: auto;
+    transform: translateX(700px);
+    animation: cards forwards 1s ease-in;
+
+}
+
+@keyframes cards{
+    to{
+        transform: translateX(0);
+    }
+}
+
+.col.col1{
+    transform: translateX(-1000px);
+    animation: cards forwards 1s ease-in;
+}
+
+@keyframes colcol1{
+    to{
+        transform: translateX(0);
+    }
+    
+}
+.card{
+    width: 200px;
+    height: 230px;
+    display: inline-block;
+    background-position: center;
+    background-size: cover;
+    padding: 15px 10px;
+    border: 1px solid rgb(229, 245, 7);
+    border-radius: 10px;
+    cursor: pointer;
+    position: relative;
+    margin: 15px ;
+    transition: ease 0.5s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+    border-color: white;
+    box-shadow: 0 0 15px #74ff03;
+}
+
+h5{
+    color: white;
+}
+
+.card .head-up{
+    background-color: rgba(0, 0, 0, 0.568);
+    padding: 10px ;
+}
+
+.card .head-bottom{
+    position: absolute;
+    bottom: 25px;
+}
+
+.card.card1{
+    background-image:url(images/R.jpg);
+}
+
+.card.card2{
+    background-image:url(images/1920x1080Page-Image-2AudiAllentown.webp);
+}
+
+.card.card3{
+    background-image:url(images/belle-voiture-luxe-generee-par-ai_644690-23906.avif);
+}
+
+.card.card4{
+    background-image:url(images/271435.jpg);
+}
+
+
+@media (max-width:1123px){
+    .col.col1{
+        display: none;
+    }
+}
+@media(max-width:581px){
+    .navbar a img{
+        display: none;
+        
+    }
+}
+
+@media (max-width:503px){
+    .container{
+        width: 600px;
+        height: 853px;
+    }
+}
